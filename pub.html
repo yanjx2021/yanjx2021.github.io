@@ -8,48 +8,46 @@
   <head>
     <title>Publication - Junxi Yan</title>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/mainstar.css" />
+    <link rel="stylesheet" href="assets/css/enhancements.css" />
   </head>
   <body class="is-preload">
+
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+      <button class="lang-btn-en active">EN</button>
+      <button class="lang-btn-zh">中</button>
+    </div>
+
     <!-- Wrapper -->
     <div id="wrapper">
       <!-- Main -->
       <div id="main">
         <div class="inner">
+
           <header id="header">
-            <a href="index.html" class="logo"
-              ><strong>Junxi Yan</strong> 闫峻溪</a
-            >
+            <a href="index.html" class="logo"><strong>Junxi Yan</strong> 闫峻溪</a>
             <ul class="icons">
               <li>
-                <a
-                  href="https://twitter.com/Yan_Junxi"
-                  class="icon brands fa-twitter"
-                  ><span class="label">Twitter</span></a
-                >
+                <a href="https://twitter.com/Yan_Junxi" class="icon brands fa-twitter">
+                  <span class="label">Twitter</span>
+                </a>
               </li>
               <li>
-                <a href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=SaAZYIsAAAAJ" class="icon brands fa-google"
-                  ><span class="label">Google Scholar</span></a
-                >
+                <a href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=SaAZYIsAAAAJ" class="icon brands fa-google">
+                  <span class="label">Google Scholar</span>
+                </a>
               </li>
               <li>
-                <a
-                  href="https://github.com/yanjx2021"
-                  class="icon brands fa-github"
-                  ><span class="label">Github</span></a
-                >
+                <a href="https://github.com/yanjx2021" class="icon brands fa-github">
+                  <span class="label">Github</span>
+                </a>
               </li>
               <li>
-                <a
-                  href="mailto:yanjx21@gmail.com"
-                  class="icon solid fa-envelope"
-                  ><span class="label">Email</span></a
-                >
+                <a href="mailto:yanjx21@gmail.com" class="icon solid fa-envelope">
+                  <span class="label">Email</span>
+                </a>
               </li>
             </ul>
           </header>
@@ -57,37 +55,120 @@
           <!-- Content -->
           <section>
             <header class="main">
-              <h1>Publications</h1>
-              <!--<p>(* indicates equal contribution)</p>-->
+              <h1><span data-en="Publications" data-zh="学术论文">Publications</span></h1>
             </header>
-            <span class="image main"
-              ><img src="images/pic13.jpg" alt=""
-            /></span>
 
-            <h2><a href="https://arxiv.org/abs/2304.08354">Tool Learning with Foundation Models</a></h2>
-            <h5>Published in ACM Computing Surveys</h5>
-            <p>
-              Yujia Qin, Shengding Hu, Yankai Lin, Weize Chen, Ning Ding, Ganqu
-              Cui, Zheni Zeng, Yufei Huang, Chaojun Xiao, Chi Han, Yi Ren Fung,
-              Yusheng Su, Huadong Wang, Cheng Qian, Runchu Tian, Kunlun Zhu, . . . <strong>Junxi Yan</strong>, . . . Zhiyuan Liu, Maosong Sun
-              &nbsp;&nbsp;
-              <a href="https://arxiv.org/pdf/2304.08354.pdf">Paper</a>  / <a href="https://github.com/OpenBMB/BMTools">Code</a>
+            <p class="pub-intro">
+              <span data-en="* indicates equal contribution. Papers listed in reverse chronological order."
+                    data-zh="* 表示同等贡献。论文按时间倒序排列。">
+                * indicates equal contribution. Papers listed in reverse chronological order.
+              </span>
             </p>
 
-            <hr id="hr-blue" />
-            <h2><a href="https://arxiv.org/pdf/2407.06677.pdf">Mixture-of-Modules: Reinventing Transformers as Dynamic Assemblies of Modules</a></h2>
-            <h5>Published in EMNLP 2024</h5>
-            <p>
-              Zhuocheng Gong, Ang Lv, Jian Guan, <strong>Junxi Yan</strong>, Wei Wu, Huishuai Zhang, Minlie Huang, Dongyan Zhao, Rui Yan
-              &nbsp;&nbsp;
-              <a href="https://arxiv.org/pdf/2407.06677.pdf">Paper</a>  / <a href="https://github.com/gzhch/Mixture-of-Modules">Code</a>
-            </p>
+            <!-- Paper 1: ICLR 2026 (newest) -->
+            <div class="pub-card reveal">
+              <div class="pub-title">
+                <a href="#">What Scales in Cross-Entropy Scaling Law?</a>
+              </div>
+              <div class="pub-venue">
+                <span class="badge badge-iclr">ICLR 2026</span>
+              </div>
+              <p class="pub-authors">
+                <strong>Junxi Yan</strong>,
+                Zixi Wei,
+                Qingyao Ai,
+                Yiqun Liu,
+                Jingtao Zhan
+              </p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/pdf/2510.04067.pdf" data-en="Paper" data-zh="论文">Paper</a>
+                <a href="https://github.com/yanjx2021/RethinkCE." data-en="Code" data-zh="代码">Code</a>
+              </p>
+            </div>
+
+            <!-- Paper 2: SIGIR 2025 -->
+            <div class="pub-card reveal">
+              <div class="pub-title">
+                <a href="#">Parametric Retrieval Augmented Generation</a>
+              </div>
+              <div class="pub-venue">
+                <span class="badge badge-sigir">SIGIR 2025</span>
+              </div>
+              <p class="pub-authors">
+                Weihang Su, Yichen Tang, Qingyao Ai, <strong>Junxi Yan</strong>, Changyue Wang, Hongning Wang, Ziyi Ye, Yujia Zhou, Yiqun Liu
+              </p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/pdf/2501.15915.pdf" data-en="Paper" data-zh="论文">Paper</a>
+                <a href="https://github.com/oneal2000/PRAG" data-en="Code" data-zh="代码">Code</a>
+              </p>
+            </div>
+
+            <!-- Paper 3: EMNLP 2024 -->
+            <div class="pub-card reveal">
+              <div class="pub-title">
+                <a href="https://arxiv.org/pdf/2407.06677.pdf">Mixture-of-Modules: Reinventing Transformers as Dynamic Assemblies of Modules</a>
+              </div>
+              <div class="pub-venue">
+                <span class="badge badge-emnlp">EMNLP 2024</span>
+              </div>
+              <p class="pub-authors">
+                Zhuocheng Gong,
+                Ang Lv,
+                Jian Guan,
+                <strong>Junxi Yan</strong>,
+                Wei Wu,
+                Huishuai Zhang,
+                Minlie Huang,
+                Dongyan Zhao,
+                Rui Yan
+              </p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/pdf/2407.06677.pdf" data-en="Paper" data-zh="论文">Paper</a>
+                <a href="https://github.com/gzhch/Mixture-of-Modules" data-en="Code" data-zh="代码">Code</a>
+              </p>
+            </div>
+
+            <!-- Paper 4: ACM Computing Surveys -->
+            <div class="pub-card reveal">
+              <div class="pub-title">
+                <a href="https://arxiv.org/abs/2304.08354">Tool Learning with Foundation Models</a>
+              </div>
+              <div class="pub-venue">
+                <span class="badge badge-survey">ACM Computing Surveys</span>
+              </div>
+              <p class="pub-authors">
+                Yujia Qin,
+                Shengding Hu,
+                Yankai Lin,
+                Weize Chen,
+                Ning Ding,
+                Ganqu Cui,
+                Zheni Zeng,
+                Yufei Huang,
+                Chaojun Xiao,
+                Chi Han,
+                Yi Ren Fung,
+                Yusheng Su,
+                Huadong Wang,
+                Cheng Qian,
+                Runchu Tian,
+                Kunlun Zhu,
+                &hellip; <strong>Junxi Yan</strong> &hellip;
+                Zhiyuan Liu,
+                Maosong Sun
+              </p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/pdf/2304.08354.pdf" data-en="Paper" data-zh="论文">Paper</a>
+                <a href="https://github.com/OpenBMB/BMTools" data-en="Code" data-zh="代码">Code</a>
+              </p>
+            </div>
+
           </section>
 
           <!-- Footer -->
           <footer id="footer">
             <hr id="major" />
-            <p class="copyright">&copy; 2025 Junxi Yan</p>
+            <p class="copyright">&copy; 2026 Junxi Yan</p>
           </footer>
         </div>
       </div>
@@ -98,13 +179,13 @@
           <!-- Menu -->
           <nav id="menu">
             <header class="major">
-              <h2>Menu</h2>
+              <h2><span data-en="Menu" data-zh="导航">Menu</span></h2>
             </header>
             <ul>
-              <li><a href="index.html">Homepage</a></li>
-              <li><a href="intro.html">Introduction</a></li>
-              <li><a href="pub.html">Publication</a></li>
-              <li><a href="cvdetail.html">Curriculum Vitae</a></li>
+              <li><a href="index.html" data-en="Homepage" data-zh="主页">Homepage</a></li>
+              <li><a href="intro.html" data-en="Introduction" data-zh="个人简介">Introduction</a></li>
+              <li><a href="pub.html" data-en="Publication" data-zh="学术论文">Publication</a></li>
+              <li><a href="cvdetail.html" data-en="Curriculum Vitae" data-zh="简历">Curriculum Vitae</a></li>
             </ul>
           </nav>
         </div>
@@ -117,5 +198,6 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/lang.js"></script>
   </body>
 </html>

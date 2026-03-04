@@ -8,81 +8,134 @@
   <head>
     <title>Introduction - Junxi Yan</title>
     <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/mainstar.css" />
+    <link rel="stylesheet" href="assets/css/enhancements.css" />
   </head>
   <body class="is-preload">
+
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+      <button class="lang-btn-en active">EN</button>
+      <button class="lang-btn-zh">中</button>
+    </div>
+
     <!-- Wrapper -->
     <div id="wrapper">
       <!-- Main -->
       <div id="main">
         <div class="inner">
+
           <!-- Header -->
           <header id="header">
-            <a href="index.html" class="logo"
-              ><strong>Junxi Yan</strong> 闫峻溪</a
-            >
+            <a href="index.html" class="logo"><strong>Junxi Yan</strong> 闫峻溪</a>
             <ul class="icons">
               <li>
-                <a
-                  href="https://twitter.com/Yan_Junxi"
-                  class="icon brands fa-twitter"
-                  ><span class="label">Twitter</span></a
-                >
+                <a href="https://twitter.com/Yan_Junxi" class="icon brands fa-twitter">
+                  <span class="label">Twitter</span>
+                </a>
               </li>
               <li>
-                <a href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=SaAZYIsAAAAJ" class="icon brands fa-google"
-                  ><span class="label">Google Scholar</span></a
-                >
+                <a href="https://scholar.google.com/citations?hl=zh-CN&authuser=1&user=SaAZYIsAAAAJ" class="icon brands fa-google">
+                  <span class="label">Google Scholar</span>
+                </a>
               </li>
               <li>
-                <a
-                  href="https://github.com/yanjx2021"
-                  class="icon brands fa-github"
-                  ><span class="label">Github</span></a
-                >
+                <a href="https://github.com/yanjx2021" class="icon brands fa-github">
+                  <span class="label">Github</span>
+                </a>
               </li>
               <li>
-                <a
-                  href="mailto:yanjx21@gmail.com"
-                  class="icon solid fa-envelope"
-                  ><span class="label">Email</span></a
-                >
+                <a href="mailto:yanjx21@gmail.com" class="icon solid fa-envelope">
+                  <span class="label">Email</span>
+                </a>
               </li>
             </ul>
           </header>
 
           <!-- Banner -->
-          <section id="banner">
+          <section id="banner" class="reveal">
             <div class="content">
               <header>
                 <h1>
-                  Hi, I’m Junxi Yan
+                  <span data-en="Hi, I'm Junxi Yan" data-zh="你好，我是闫峻溪">Hi, I'm Junxi Yan</span>
                 </h1>
-                <p>UNDERGRAD@TSINGHUA, CS & SEM</p>
+                <p>
+                  <span data-en="SENIOR UNDERGRAD @ TSINGHUA · CS &amp; SEM" data-zh="清华大学大四本科生 · 计算机科学 &amp; 金融">SENIOR UNDERGRAD @ TSINGHUA · CS &amp; SEM</span>
+                </p>
               </header>
               <p>
-                I am an undergraduate student at Tsinghua University, majoring in Computer Science and Finance. I have broad interests in natural language processing, with a particular focus on large language models (LLMs), LLM-driven AI agents and its application in science, elicition and interpretability of LLM knowledge.
+                <span data-en="I am a final-year undergraduate at Tsinghua University, admitted at age 16 to the dual-degree program in Computer Science and Finance (SEM). Maintaining an excellent academic record throughout, I will join Tsinghua University Shenzhen International Graduate School (THUIR / Faith Lab) as a PhD student in Fall 2026, advised by Prof. Yiqun Liu and Prof. Jingtao Zhan."
+                      data-zh="我16岁考入清华大学计算机与金融双学士学位项目，在校成绩优异。2026年秋，我将以直博生身份加入清华大学深圳国际研究生院（THUIR / Faith实验室），导师为刘奕群教授与詹靖涛教授。">
+                  I am a final-year undergraduate at Tsinghua University, admitted at age 16 to the dual-degree program in Computer Science and Finance (SEM). Maintaining an excellent academic record throughout, I will join Tsinghua University Shenzhen International Graduate School (THUIR / Faith Lab) as a PhD student in Fall 2026, advised by Prof. Yiqun Liu and Prof. Jingtao Zhan.
+                </span>
               </p>
               <p>
-                Looking forward, I am seeking a Ph.D. position in LLM-related fields, starting from Fall 2026. If you are interested in my research or would like to explore potential collaborations, please feel free to reach out to me.
+                <span data-en="My research spans the frontiers of AI, including large language model reasoning, LLM architectures, AI agents, tool learning, and information retrieval. I warmly welcome collaborations with researchers and industry pioneers at the cutting edge of these fields."
+                      data-zh="我对人工智能前沿领域有充分的兴趣，研究方向涵盖大模型推理、大模型架构、智能体、工具学习及信息检索，已发表顶会论文3篇、顶刊1篇，总引用量超500。期待与学界及行业先锋在相关方向开展深度合作。">
+                  My research spans the frontiers of AI, including large language model reasoning, LLM architectures, AI agents, tool learning, and information retrieval. I have published 3 top-tier conference papers and 1 top journal paper, with over 500 total citations. I warmly welcome collaborations with researchers and industry pioneers at the cutting edge of these fields.
+                </span>
               </p>
+
+              <!-- Research Interests -->
+              <p style="margin-bottom: 0.5em;">
+                <strong>
+                  <span data-en="Research Interests:" data-zh="研究方向：">Research Interests:</span>
+                </strong>
+              </p>
+              <ul class="interest-tags">
+                <li><span data-en="Scaling Laws for LLMs" data-zh="大模型缩放规律">Scaling Laws for LLMs</span></li>
+                <li><span data-en="Information Retrieval" data-zh="信息检索">Information Retrieval</span></li>
+                <li><span data-en="LLM Agents" data-zh="大模型智能体">LLM Agents</span></li>
+                <li><span data-en="Tool Learning" data-zh="工具学习">Tool Learning</span></li>
+                <li><span data-en="LLM Architectures" data-zh="大模型架构">LLM Architectures</span></li>
+              </ul>
             </div>
             <span class="image object">
-              <img src="images/pic12.jpg" alt="" />
+              <img src="images/pic12.jpg" alt="Junxi Yan" />
             </span>
-
           </section>
-          
 
-          
+          <!-- Recent News -->
+          <section class="news-section reveal">
+            <h2>
+              <span data-en="&#128240; Recent News" data-zh="&#128240; 近期动态">&#128240; Recent News</span>
+            </h2>
+            <ul class="news-timeline reveal-stagger">
+              <li>
+                <span class="news-date">Feb 2026</span>
+                <span class="news-content">
+                  <span data-en='Paper &ldquo;What Scales in Cross-Entropy Scaling Law?&rdquo; accepted at ICLR 2026 (Poster).'
+                        data-zh='论文 &ldquo;What Scales in Cross-Entropy Scaling Law?&rdquo; 被 ICLR 2026 录取（Poster）。'>
+                    Paper &ldquo;What Scales in Cross-Entropy Scaling Law?&rdquo; accepted at ICLR 2026 (Poster).
+                  </span>
+                </span>
+              </li>
+              <li>
+                <span class="news-date">Jun 2026</span>
+                <span class="news-content">
+                  <span data-en="Expected B.Eng graduation from Tsinghua University."
+                        data-zh="即将从清华大学本科毕业，获工学学士学位。">
+                    Expected B.Eng graduation from Tsinghua University.
+                  </span>
+                </span>
+              </li>
+              <li>
+                <span class="news-date">Sep 2026</span>
+                <span class="news-content">
+                  <span data-en="Joining Tsinghua SIGS (THUIR / Faith Lab) as a PhD student."
+                        data-zh="以直博生身份加入清华大学深圳国际研究生院（THUIR / Faith实验室）。">
+                    Joining Tsinghua SIGS (THUIR / Faith Lab) as a PhD student.
+                  </span>
+                </span>
+              </li>
+            </ul>
+          </section>
+
           <!-- Footer -->
           <footer id="footer">
             <hr id="major" />
-            <p class="copyright">&copy; 2025 Junxi Yan</p>
+            <p class="copyright">&copy; 2026 Junxi Yan</p>
           </footer>
         </div>
       </div>
@@ -93,13 +146,13 @@
           <!-- Menu -->
           <nav id="menu">
             <header class="major">
-              <h2>Menu</h2>
+              <h2><span data-en="Menu" data-zh="导航">Menu</span></h2>
             </header>
             <ul>
-              <li><a href="index.html">Homepage</a></li>
-              <li><a href="intro.html">Introduction</a></li>
-              <li><a href="pub.html">Publication</a></li>
-              <li><a href="cvdetail.html">Curriculum Vitae</a></li>
+              <li><a href="index.html" data-en="Homepage" data-zh="主页">Homepage</a></li>
+              <li><a href="intro.html" data-en="Introduction" data-zh="个人简介">Introduction</a></li>
+              <li><a href="pub.html" data-en="Publication" data-zh="学术论文">Publication</a></li>
+              <li><a href="cvdetail.html" data-en="Curriculum Vitae" data-zh="简历">Curriculum Vitae</a></li>
             </ul>
           </nav>
         </div>
@@ -112,5 +165,6 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/lang.js"></script>
   </body>
 </html>
