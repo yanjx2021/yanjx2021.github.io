@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html lang="en">
+  <head>
+    <title data-en="Travel Journal | Junxi Yan" data-zh="旅行小记 | 闫峻溪">Travel Journal | Junxi Yan</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Junxi Yan’s travel journal: journeys across China from 2023 to 2025, and a conference trip to Brazil. Explore routes by year." />
+    <link rel="canonical" href="https://yanjx2021.github.io/travel.html" />
+    <link rel="stylesheet" href="assets/css/mainstar.css" />
+    <link rel="stylesheet" href="assets/css/enhancements.css" />
+    <link rel="stylesheet" href="assets/css/travel.css" />
+  </head>
+  <body class="is-preload travel-body">
+
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+      <button type="button" class="lang-btn-en active" lang="en" aria-label="English" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn-zh" lang="zh-CN" aria-label="中文" aria-pressed="false">中</button>
+    </div>
+
+    <!-- Wrapper -->
+    <div id="wrapper">
+      <!-- Main -->
+      <div id="main">
+        <div class="inner">
+
+          <!-- Header -->
+          <header id="header">
+            <a href="index.html" class="logo"><strong>Junxi Yan</strong> 闫峻溪</a>
+            <ul class="icons">
+              <li>
+                <a href="https://twitter.com/Yan_Junxi" aria-label="Twitter" class="icon brands fa-twitter">
+                  <span class="label">Twitter</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://scholar.google.com/citations?user=SaAZYIsAAAAJ" aria-label="Google Scholar" class="icon brands fa-google">
+                  <span class="label">Google Scholar</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/yanjx2021" aria-label="GitHub" class="icon brands fa-github">
+                  <span class="label">GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:yanjx21@gmail.com" aria-label="Email" class="icon solid fa-envelope">
+                  <span class="label">Email</span>
+                </a>
+              </li>
+            </ul>
+          </header>
+
+          <section class="travel-page" data-travel>
+            <header>
+              <p class="travel-kicker" data-en="A TRAVEL JOURNAL" data-zh="旅行小记">A TRAVEL JOURNAL</p>
+              <h1 data-en="Places along the way" data-zh="沿途的风景">Places along the way</h1>
+              <p class="travel-lead" data-en="A few years of journeys. Explore a place, or follow a route." data-zh="几年的足迹，留在一张地图上。点一个地方，或沿着路线走一遍。">A few years of journeys. Explore a place, or follow a route.</p>
+            </header>
+            <div class="travel-toolbar">
+            <div class="travel-filters" role="group" aria-label="Travel years / 旅行年份" hidden>
+              <span data-en="By year" data-zh="按年份">By year</span>
+              <button type="button" data-year="all" aria-pressed="true" data-en="All years" data-zh="全部年份">All years</button>
+              <button type="button" data-year="2023" aria-pressed="false">2023</button>
+              <button type="button" data-year="2024" aria-pressed="false">2024</button>
+              <button type="button" data-year="2025" aria-pressed="false">2025</button>
+            </div>
+            <p class="travel-count" role="status" aria-live="polite"></p>
+            </div>
+            <div class="travel-layout" hidden>
+              <div class="map-topbar">
+                <div class="journey-picker">
+                  <label for="trip-select" class="travel-sr-only" data-en="Choose a journey" data-zh="选一段旅程">Choose a journey</label>
+                  <select id="trip-select"></select>
+                </div>
+                <div aria-label="Map region / 地图区域" class="map-countries" role="group">
+<button aria-pressed="true" data-en="China" data-map="china" data-zh="中国" type="button">China</button>
+<button aria-pressed="false" data-en="Brazil" data-map="brazil" data-zh="巴西" type="button">Brazil</button>
+</div>
+              </div>
+              <div class="travel-map">
+                <div class="map-surface">
+<h2 class="map-heading" data-en="ACROSS CHINA" data-zh="国内足迹">ACROSS CHINA</h2>
+<svg aria-labelledby="map-title map-description" class="map-viewport" role="group" tabindex="0" viewBox="0 0 820 620">
+<title data-en="Travel destinations in China" data-zh="国内旅行目的地" id="map-title">Travel destinations in China</title>
+<desc data-en="Select a year and journey to explore. Choose a destination on the map or in the stop list. Use plus and minus to zoom, zero to reset, and arrow keys to pan." data-zh="选择年份和行程，点击地图标点或地点列表查看目的地。可用加减键缩放、数字零复位、方向键平移。" id="map-description">Select a year and journey to explore. Choose a destination on the map or in the stop list. Use plus and minus to zoom, zero to reset, and arrow keys to pan.</desc>
+<image aria-hidden="true" height="620" href="assets/maps/china.svg" width="820"/>
+<g class="map-regions"></g>
+<g aria-hidden="true" class="map-areas"></g>
+<g class="map-routes"></g>
+<g class="map-pins"></g>
+<g aria-hidden="true" class="map-labels"></g>
+<g aria-hidden="true" class="map-playback"><path class="route-trace" pathLength="100"></path><circle class="route-traveler" hidden="" r="6"></circle></g></svg>
+<div class="map-peek" hidden=""></div><div class="map-controls">
+<button aria-label="Zoom in / 放大" class="map-zoom" data-zoom="in" type="button">+</button>
+<button aria-label="Zoom out / 缩小" class="map-zoom" data-zoom="out" type="button">−</button>
+<button class="map-focus" data-en="Focus route" data-zh="聚焦行程" type="button">Focus route</button>
+<button class="map-reset" data-en="Whole map" data-zh="全图" type="button">Whole map</button>
+</div>
+</div>
+                <div class="route-playback">
+                  <button type="button" class="journey-previous" data-en="Previous" data-zh="上一程">Previous</button>
+                  <button type="button" class="journey-play" aria-pressed="false" data-en="Play a journey" data-zh="播放行程">Play a journey</button>
+                  <button type="button" class="journey-next" data-en="Next" data-zh="下一程">Next</button>
+                  <div class="route-scrubber" hidden>
+                    <label for="route-progress" class="travel-sr-only" data-en="Journey progress" data-zh="路线播放进度">Journey progress</label>
+                    <input type="range" id="route-progress" min="0" max="100" value="0" step="1" />
+                  </div>
+                  <span class="route-play-status"></span>
+                </div>
+                <div class="map-legends"><div class="footprint-legend">
+<span class="province-legend" data-en="Visited provinces" data-zh="省级足迹">Visited provinces</span>
+<span class="area-legend" data-en="Cities &amp; counties" data-zh="城市与县区">Cities &amp; counties</span>
+</div><div aria-label="Route years / 路线年份" class="map-legend">
+<span data-legend-year="2023" style="--route-color: #426d94">2023</span>
+<span data-legend-year="2024" style="--route-color: #38796e">2024</span>
+<span data-legend-year="2025" style="--route-color: #a97432">2025</span>
+<span data-en="Personal places" data-legend-connections="" data-zh="生活足迹" style="--route-color: #725985">Personal places</span>
+</div></div>
+                <p class="map-caption" data-en="Select a shaded region or a place to explore. Lines connect stops in itinerary order." data-zh="点选着色地区或地点探索。连线示意行程中的地点顺序。">Select a shaded region or a place to explore. Lines connect stops in itinerary order.</p>
+                <p class="map-selection travel-sr-only" role="status" aria-live="polite"></p>
+              </div>
+              <div class="travel-notebook">
+                <div class="trip-detail"></div>
+                <p class="travel-return"><a href="intro.html#banner" data-en="Back to my introduction" data-zh="回到个人简介">Back to my introduction</a></p>
+              </div>
+            </div>
+            <noscript>
+              <div class="travel-nojs">
+                <article><h2 data-en="Four days in Chongqing" data-zh="重庆四日">Four days in Chongqing</h2><p data-en="Apr 29 – May 2, 2023 · 4 days" data-zh="2023.04.29—05.02 · 4 天">Apr 29 – May 2, 2023 · 4 days</p><p data-en="Chongqing" data-zh="重庆">Chongqing</p><p data-en="Old streets, hillside neighborhoods, and the city after dark. A dense few days on foot, by monorail, and across the river." data-zh="从山城街巷走到两江夜景，坐轻轨、乘索道，也钻进老茶馆。四天里装下了不少重庆的不同侧面。">Old streets, hillside neighborhoods, and the city after dark. A dense few days on foot, by monorail, and across the river.</p></article>
+                <article><h2 data-en="Qingdao &amp; Jinan" data-zh="青岛与济南">Qingdao &amp; Jinan</h2><p data-en="Oct 1–4, 2023 · 4 days" data-zh="2023.10.01—10.04 · 4 天">Oct 1–4, 2023 · 4 days</p><p data-en="Qingdao · Jinan" data-zh="青岛 · 济南">Qingdao · Jinan</p><p data-en="From Qingdao’s coast and old town to Jinan’s springs, with a train ride between two very different cities." data-zh="前半程沿着青岛海岸和老城走，后半程坐高铁到济南看泉水、逛街巷。四天，两种很不一样的城市风景。">From Qingdao’s coast and old town to Jinan’s springs, with a train ride between two very different cities.</p></article>
+                <article><h2 data-en="Xiamen &amp; Gulangyu" data-zh="厦门与鼓浪屿">Xiamen &amp; Gulangyu</h2><p data-en="Apr 28–30, 2024 · 3 days" data-zh="2024.04.28—04.30 · 3 天">Apr 28–30, 2024 · 3 days</p><p data-en="Xiamen" data-zh="厦门">Xiamen</p><p data-en="A short seaside trip with a full day on Gulangyu: gardens, museums, ferry rides, and a little time looking out over the water." data-zh="三天的海边小旅行，留了一整天给鼓浪屿。植物园、索道、轮渡、岛上的博物馆，再到集美和环岛海岸。">A short seaside trip with a full day on Gulangyu: gardens, museums, ferry rides, and a little time looking out over the water.</p></article>
+                <article><h2 data-en="A week around the Greater Bay Area" data-zh="大湾区七日">A week around the Greater Bay Area</h2><p data-en="Sep 27 – Oct 3, 2024 · 7 days" data-zh="2024.09.27—10.03 · 7 天">Sep 27 – Oct 3, 2024 · 7 days</p><p data-en="Guangzhou · Zhuhai · Shenzhen" data-zh="广州 · 珠海 · 深圳">Guangzhou · Zhuhai · Shenzhen</p><p data-en="Guangzhou’s old neighborhoods and riverfront, campuses in Zhuhai, then a boat to Shenzhen for art spaces and the waterfront." data-zh="广州的老街与珠江夜景，珠海的校园与海滨，再坐船到深圳。城市之间的转场，也成了旅行的一部分。">Guangzhou’s old neighborhoods and riverfront, campuses in Zhuhai, then a boat to Shenzhen for art spaces and the waterfront.</p></article>
+                <article><h2 data-en="A loop through Jiangxi" data-zh="江西环线">A loop through Jiangxi</h2><p data-en="May Day, 2025 · about 5 days" data-zh="2025 年五一 · 约 5 天">May Day, 2025 · about 5 days</p><p data-en="Nanchang · Lushan · Jingdezhen · Wuyuan · Nanchang" data-zh="南昌 · 庐山 · 景德镇 · 婺源 · 南昌">Nanchang · Lushan · Jingdezhen · Wuyuan · Nanchang</p><p data-en="Starting and ending in Nanchang, with a mountain day in Lushan, a stop in Jingdezhen, and an old village or town in Wuyuan." data-zh="从南昌出发又回到南昌，中间留一天给庐山，接着到景德镇，再走进婺源的古镇或古村。每天换一种风景。">Starting and ending in Nanchang, with a mountain day in Lushan, a stop in Jingdezhen, and an old village or town in Wuyuan.</p></article>
+                <article><h2 data-en="Mountains &amp; sea in Guangxi" data-zh="广西的山与海">Mountains &amp; sea in Guangxi</h2><p data-en="National Day, 2025 · about 7 days" data-zh="2025 年十一 · 约 7 天">National Day, 2025 · about 7 days</p><p data-en="Nanning · Guilin · Yangshuo · Beihai · Nanning" data-zh="南宁 · 桂林 · 阳朔 · 北海 · 南宁">Nanning · Guilin · Yangshuo · Beihai · Nanning</p><p data-en="A loop from Nanning through Guilin and Yangshuo, then out to Beihai’s coast. Karst hills, bamboo rafting, and a change of scenery by the sea." data-zh="从南宁出发，经过桂林、阳朔，再到北海看海。山水、竹筏和海滨被串进同一趟假期，最后回到南宁。">A loop from Nanning through Guilin and Yangshuo, then out to Beihai’s coast. Karst hills, bamboo rafting, and a change of scenery by the sea.</p></article>
+                <article><h2 data-en="Brazil · a conference and two cities" data-zh="巴西 · 参会与两座城市">Brazil · a conference and two cities</h2><p data-en="Around Apr 23–29, 2025" data-zh="约 2025.04.23—04.29">Around Apr 23–29, 2025</p><p data-en="Rio de Janeiro · São Paulo" data-zh="里约热内卢 · 圣保罗">Rio de Janeiro · São Paulo</p><p data-en="About three days at a conference in Rio, a day visiting Christ the Redeemer and Sugarloaf Mountain, then on to São Paulo the following day." data-zh="在里约热内卢参会约三天，留出一天游览基督像和糖面包山，之后一天前往圣保罗。">About three days at a conference in Rio, a day visiting Christ the Redeemer and Sugarloaf Mountain, then on to São Paulo the following day.</p></article>
+                <p class="travel-return"><a href="intro.html#banner" data-en="Back to my introduction" data-zh="回到个人简介">Back to my introduction</a></p>
+              </div>
+            </noscript>
+          </section>
+
+          <!-- Footer -->
+          <footer id="footer">
+            <hr id="major" />
+            <p class="copyright">&copy; 2026 Junxi Yan</p>
+          </footer>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div id="sidebar">
+        <div class="inner">
+          <!-- Menu -->
+          <nav id="menu">
+            <header class="major">
+              <h2><span data-en="Menu" data-zh="导航">Menu</span></h2>
+            </header>
+            <ul>
+              <li><a href="index.html" data-en="Homepage" data-zh="主页">Homepage</a></li>
+              <li><a href="intro.html" data-en="Introduction" data-zh="个人简介">Introduction</a></li>
+              <li><a href="pub.html" data-en="Publications" data-zh="学术论文">Publications</a></li>
+              <li><a href="cvdetail.html" data-en="Curriculum Vitae" data-zh="简历">Curriculum Vitae</a></li>
+              <li><a href="travel.html" aria-current="page" data-en="Travel Journal" data-zh="旅行小记">Travel Journal</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/lang.js"></script>
+    <script src="assets/js/travel-data.js"></script>
+    <script src="assets/js/travel-map-data.js"></script>
+    <script src="assets/js/travel.js"></script>
+  </body>
+</html>

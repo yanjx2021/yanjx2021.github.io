@@ -10,6 +10,7 @@
   var LANG_KEY = 'preferred-lang';
 
   function setLang(lang) {
+    lang = lang === 'zh' ? 'zh' : 'en';
     // Plain-text nodes
     document.querySelectorAll('[data-en]').forEach(function (el) {
       el.textContent = (lang === 'zh') ? (el.dataset.zh || el.dataset.en) : el.dataset.en;
@@ -20,11 +21,12 @@
       el.innerHTML = (lang === 'zh') ? (el.dataset.zhHtml || el.dataset.enHtml) : el.dataset.enHtml;
     });
 
-    // Toggle active class on buttons
-    var btnEn = document.querySelector('.lang-btn-en');
-    var btnZh = document.querySelector('.lang-btn-zh');
-    if (btnEn) btnEn.classList.toggle('active', lang === 'en');
-    if (btnZh) btnZh.classList.toggle('active', lang === 'zh');
+    // Keep the visible and accessible state of every language button in sync.
+    document.querySelectorAll('.lang-btn-en, .lang-btn-zh').forEach(function (btn) {
+      var active = btn.classList.contains('lang-btn-' + lang);
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
 
     // Persist preference
     try {
@@ -33,6 +35,7 @@
 
     // Store on document for other scripts
     document.documentElement.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en');
+    document.dispatchEvent(new CustomEvent('site:languagechange', { detail: { lang: lang } }));
   }
 
   function initLang() {
@@ -40,7 +43,7 @@
     try {
       saved = localStorage.getItem(LANG_KEY);
     } catch (e) {}
-    var lang = saved || 'en';
+    var lang = saved === 'zh' ? 'zh' : 'en';
     setLang(lang);
 
     // Wire up buttons
@@ -68,7 +71,8 @@
     var els = document.querySelectorAll('.reveal');
     if (!els.length) return;
 
-    if ('IntersectionObserver' in window) {
+    var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ('IntersectionObserver' in window && !reducedMotion) {
       var observer = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
@@ -76,9 +80,12 @@
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12 });
+      }, { threshold: 0.02 });
 
-      els.forEach(function (el) { observer.observe(el); });
+      els.forEach(function (el) {
+        el.classList.add('reveal-pending');
+        observer.observe(el);
+      });
     } else {
       // Fallback: show all immediately
       els.forEach(function (el) { el.classList.add('visible'); });
