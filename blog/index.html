@@ -90,15 +90,19 @@
 <p class="blog-film-credit" data-en="AI-generated visuals · Music by Beat Mekanik" data-zh="AI 生成画面 · 配乐 Beat Mekanik">AI-generated visuals · Music by Beat Mekanik</p>                    <a class="blog-post-action" href="https://x.com/Yan_Junxi/status/2129959670462959632"><span data-en="Original post on X" data-zh="X 原帖">Original post on X</span> <span aria-hidden="true">↗</span></a>
                   </div>
                   <figure class="blog-post-media">
-                    <div class="blog-x-video" data-x-video="2129959670462959632">
-                      <div class="blog-x-video-player"></div>
-                      <a class="blog-x-video-poster" href="https://x.com/Yan_Junxi/status/2129959670462959632">
-                        <img src="../assets/posts/faith-lab-film/cover.jpg" alt="" width="1200" height="675" />
-                        <span class="blog-x-video-play">
+                    <div class="blog-video">
+                      <a class="blog-video-poster" href="../assets/posts/faith-lab-film/film.mp4">
+                        <img src="../assets/posts/faith-lab-film/cover.jpg" alt="" width="1280" height="720" decoding="async" />
+                        <span class="blog-video-play">
                           <span class="icon solid fa-play" aria-hidden="true"></span>
-                          <span data-en="Play video" data-zh="播放短片">Play video</span>
+                          <span data-en="Play film" data-zh="播放短片">Play film</span>
                         </span>
                       </a>
+                      <template>
+                        <video controls playsinline preload="none" poster="../assets/posts/faith-lab-film/cover.jpg" width="1280" height="720" aria-labelledby="faith-lab-film-title">
+                          <source src="../assets/posts/faith-lab-film/film.mp4" type="video/mp4" />
+                        </video>
+                      </template>
                     </div>
                   </figure>
               </article>

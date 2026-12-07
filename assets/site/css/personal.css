@@ -2,12 +2,17 @@
 
 /* Personal notes and small, user-controlled illustrations. */
 body.index-page { min-width: 0; overflow-x: hidden; overflow-y: auto; }
-.index-page #wrapper { position: relative; height: auto; min-height: 100vh; }
+.index-page #wrapper { position: relative; height: auto; min-height: 100vh; animation: wrapper .65s ease-out both; }
+.index-page #overlay { animation: overlay .9s ease-out both; }
+.index-page #header { animation: header .7s .12s ease-out both; }
+.index-page #header nav.home-social li { animation: nav-icons .42s .24s ease-out both; }
+.index-page #header nav.home-social li:nth-child(2) { animation-delay: .32s; }
+.index-page #header nav.home-social li:nth-child(3) { animation-delay: .4s; }
+.index-page #header nav.home-social li:nth-child(n + 4) { animation-delay: .48s; }
 .index-page #wrapper,
 .index-page #overlay,
 .index-page #header,
 .index-page #header .home-social li {
-  animation: none;
   opacity: 1;
 }
 .index-page #main { position: relative; height: 100vh; height: 100svh; min-height: 34rem; }
@@ -19,9 +24,13 @@ body.index-page { min-width: 0; overflow-x: hidden; overflow-y: auto; }
   background-size: cover;
   background-position: 50% 43%;
   background-repeat: no-repeat;
-  animation: none;
+  animation: home-background-drift 24s ease-in-out infinite alternate;
   transform: scale(1.12) translateY(3vh);
   transform-origin: center;
+}
+@keyframes home-background-drift {
+  from { transform: translate3d(4%, 3vh, 0) scale(1.12); }
+  to { transform: translate3d(-4%, 3vh, 0) scale(1.12); }
 }
 @media (max-width: 736px) and (orientation: portrait) {
   .index-page #bg { background-image: url("../../images/home/background-mobile.webp"); }
