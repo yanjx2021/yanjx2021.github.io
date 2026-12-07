@@ -1,27 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<url>
-  <loc>https://yanjx2021.github.io/</loc>
-  <lastmod>2026-11-25</lastmod>
-</url>
-<url>
-  <loc>https://yanjx2021.github.io/intro.html</loc>
-  <lastmod>2026-11-25</lastmod>
-</url>
-<url>
-  <loc>https://yanjx2021.github.io/pub.html</loc>
-  <lastmod>2026-11-25</lastmod>
-</url>
-<url>
-  <loc>https://yanjx2021.github.io/cvdetail.html</loc>
-  <lastmod>2026-11-25</lastmod>
-</url>
-<url>
-  <loc>https://yanjx2021.github.io/travel.html</loc>
-  <lastmod>2026-11-25</lastmod>
-</url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://yanjx2021.github.io/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/intro/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/pub/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/cvdetail/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/blog/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/blog/faith-lab-film/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://yanjx2021.github.io/blog/travel-journal/</loc>
+    <lastmod>2026-11-25</lastmod>
+  </url>
 </urlset>
